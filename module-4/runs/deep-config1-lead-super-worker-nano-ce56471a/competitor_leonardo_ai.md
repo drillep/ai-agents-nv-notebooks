@@ -1,0 +1,96 @@
+# Leonardo.Ai Competitive Analysis
+
+## Pricing
+- **Free Tier**:
+  - 150 tokens daily (refreshes daily, non-rollover)
+  - Public generations only
+  - Non-exclusive, royalty-free commercial-use license (but Leonardo owns outputs)
+  - Suitable for testing and exploration
+- **Paid Plans** (monthly billing):
+  - **Apprentice**: $10/month
+    - 8,500 monthly tokens
+    - Commercial rights assigned to user
+    - 5 concurrent jobs
+    - Private generations available
+  - **Artisan**: $20/month
+    - 25,000 monthly tokens
+    - Commercial rights assigned to user
+    - 10 concurrent jobs
+    - Realtime Canvas feature
+  - **Maestro**: $48/month
+    - 60,000 monthly tokens
+    - Commercial rights assigned to user
+    - 20 concurrent jobs
+    - API access included
+  - **Enterprise**: Custom pricing
+    - Higher token limits
+    - Team collaboration features
+    - Custom model training
+    - Dedicated support
+- **Token Usage**:
+  - Varies by model, resolution, and settings
+  - Rough estimate: 3,000-10,000 images/month on Artisan plan depending on usage
+  - Unlimited relaxed generation available on higher tiers for specific video models
+- **API Access**:
+  - Available on Maestro and Enterprise plans
+  - Pay-as-you-go API also available separately
+  - Token-based pricing for API usage
+
+## Commercial Use and Indemnity Caveats
+- **Commercial Rights**:
+  - **Paid Plans**: Full commercial rights assigned to user (Apprentice and above)
+    - No royalties or attribution required
+    - Can use for client work, advertising, merchandise, products for sale
+    - Ownership of generated images retained by user
+  - **Free Tier**: Non-exclusive, royalty-free commercial-use license
+    - Leonardo.Ai retains ownership of generated assets
+    - Outputs are public and visible to other users
+    - Can be remixed through platform features
+    - Risk for confidential work due to public nature
+- **Indemnity**:
+  - No explicit IP indemnity mentioned in standard terms
+  - Users responsible for ensuring generated content doesn't infringe on third-party rights
+  - Recommendation: Review outputs for potential IP issues, especially with recognizable elements
+- **Restrictions**:
+  - Must comply with Leonardo.Ai's Terms of Service and Acceptable Use Policy
+  - Prohibited content: Illegal, infringing, harmful, etc.
+  - Free tier outputs are public by default
+  - Private generations require paid plan
+- **Important Notes**:
+  - Paid private outputs give user ownership as between user and Leonardo.Ai
+  - For confidential commercial assets, paid plan with private mode is necessary
+  - Platform features may allow remixing of public outputs
+
+## Workflow/API Fit
+- **Web Interface**:
+  - Browser-based platform with intuitive UI
+  - Multiple preset styles and models
+  - Custom model training capability
+  - Realtime Canvas (Artisan+): Live drawing and generation integration
+  - Image editing tools: Background removal, inpainting, outpainting, upscaling
+  - Elements/Style presets for brand consistency
+- **API Access**:
+  - REST API available (Maestro plan and above, or separate API subscription)
+  - Programmatic access to generation capabilities
+  - Supports: Text-to-image, image-to-image, training, etc.
+  - Documentation available for developers
+  - Enables custom creative workflows and integration
+- **Workflow Features**:
+  - Prompt-based generation with negative prompts
+  - Multiple generation modes (fast, quality, etc.)
+  - Seed control for reproducibility
+  - Batch generation capabilities
+  - Model customization and fine-tuning
+  - Team collaboration features on higher tiers
+- **Integration Considerations**:
+  - Good balance of usability and customization
+  - Strong for marketing teams needing brand consistency
+  - API enables integration into marketing automation pipelines
+  - Less enterprise-focused than Adobe Firefly but more accessible than self-hosted SD
+  - Active model development and community
+
+## Marketing/Specific Use Cases
+- **Best For**: Marketing teams needing customizable generation with commercial safety
+- **Strong For**: Brand-consistent asset creation, product mockups, social ads with editing needs
+- **Weak For**: Companies requiring IP indemnity; very high-volume production without API optimization
+- **Integration Potential**: High for API-driven workflows; moderate for manual creative processes

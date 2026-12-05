@@ -1,0 +1,94 @@
+# Ideogram Competitive Analysis
+
+## Pricing
+- **Free Tier**:
+  - 10 slow credits per week (refreshes weekly)
+  - Full commercial usage rights included
+  - Public generations only (visible to community)
+  - No priority credits
+- **Paid Subscriptions** (monthly billing, annual discount available):
+  - **Basic**: $7/month (annual) / $8/month (monthly)
+    - Subscription plan with monthly image quota
+    - Commercial use included
+  - **Plus**: $16/month (annual) / $20/month (monthly)
+    - 1,000 priority credits per month
+    - Unlimited slow credits
+    - Commercial use included
+  - **Pro**: $48/month (annual) / $60/month (monthly)
+    - 3,000 priority credits per month
+    - Unlimited slow credits
+    - Commercial use included
+  - **Team**: $24/user/month (annual) / $30/user/month (monthly)
+    - Per-seat pricing
+    - Includes priority credits based on seats
+    - Commercial use included
+  - **Enterprise**: Custom pricing
+    - Volume discounts and custom agreements
+- **API Access** (separate from subscriptions):
+  - Pay-as-you-go billing
+  - Model 4.0 API tiers:
+    - Turbo: $0.03 per image (fastest, lowest cost)
+    - Default: $0.06 per image (balanced quality/speed)
+    - Quality: $0.10 per image (highest fidelity)
+    - Custom/Enterprise: Not yet announced
+  - No monthly minimum; credits purchased as needed
+  - Enterprise customers can negotiate volume discounts
+- **Credit Top-ups**: $4 packs (150-250 credits)
+
+## Commercial Use and Indemnity Caveats
+- **Commercial Rights**:
+  - **Key Differentiator**: Ideogram does NOT claim ownership of user-generated outputs
+  - Free tier: Full commercial usage rights (but outputs are public)
+  - Paid plans: Commercial use permitted with no ownership claims by Ideogram
+  - Users are free to use outputs for any purpose, including commercial
+  - No revenue thresholds or restrictions based on company size
+- **Indemnity**:
+  - No explicit IP indemnity provided in standard terms
+  - Users responsible for ensuring generated content doesn't infringe on third-party rights
+  - Ideogram's Terms of Service state they don't restrict commercial use but don't guarantee non-infringement
+  - Recommendation: Review outputs for potential IP issues, especially with recognizable elements or styles
+- **Restrictions**:
+  - Must comply with Ideogram's Terms of Service and Usage Policy
+  - Prohibited: Illegal content, CSAM, deepfakes without consent, etc.
+  - Outputs may not be presented as real photographs of real events (for news/journalism contexts)
+  - Free tier outputs are public by default
+  - Private generations require paid plan (Basic+)
+- **Important Notes**:
+  - Strong text rendering capabilities make it ideal for ads with copy, product mockups, signage
+  - No attribution required for commercial use
+  - Outputs can be used for merchandise, advertising, client work, etc.
+
+## Workflow/API Fit
+- **Web Interface**:
+  - Browser-based platform with clean, intuitive UI
+  - Focus on text accuracy and readability in images
+  - Preset styles and stylesheets for consistent aesthetics
+  - Image weighting and prompt importance control
+  - Magic Prompt feature for enhanced prompt interpretation
+  - Upscaling and editing capabilities
+- **API Access**:
+  - REST API available (separate from web subscription)
+  - Programmatic access to generation capabilities
+  - Supports: Text-to-image with various quality/speed tradeoffs
+  - Documentation available for developers
+  - Enables integration into custom workflows and automation
+  - Rate limits based on purchased credits
+- **Workflow Features**:
+  - Prompt-based generation with adjustable parameters
+  - Seed control for reproducibility
+  - Batch generation capabilities via API
+  - Style reference and consistency features
+  - Text rendering optimization (specialized for legible text in images)
+  - Community features: Explore public generations, remix capabilities
+- **Integration Considerations**:
+  - Good for marketing teams needing accurate text in images
+  - API enables programmatic integration for ad generation pipelines
+  - Strong for social ads, product mockups, web banners requiring text
+  - Less complex than self-hosted solutions but more flexible than some closed platforms
+  - Active development with regular model updates (Ideogram 3, 4, etc.)
+
+## Marketing/Specific Use Cases
+- **Best For**: Marketing visuals requiring accurate, readable text (ads, banners, product mockups)
+- **Strong For**: Social media ads, display ads, product packaging mockups, signage visualization
+- **Weak For**: Highly artistic or abstract visuals where text is not primary; companies needing IP indemnity
+- **Integration Potential**: High for API-driven workflows focused on text-heavy marketing assets
